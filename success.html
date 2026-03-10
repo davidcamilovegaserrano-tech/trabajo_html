@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed — MusicStream</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/base/layout.css">
+    <link rel="stylesheet" href="css/base/components.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">🎵 Music<span>Stream</span></div>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Discover</a>
+            <a href="success.html" class="nav-link active">Library</a>
+            <a href="#" class="nav-link">Store</a>
+        </nav>
+        <div class="header-actions">
+            <div class="profile-avatar">JD</div>
+        </div>
+    </header>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <h3>My Music</h3>
+            <ul class="playlist-list">
+                <li><a href="#">All Music</a></li>
+                <li><a href="#">Recently Purchased</a></li>
+                <li><a href="#">My Albums</a></li>
+                <li><a href="#">Liked Songs</a></li>
+                <li><a href="#">Playlists</a></li>
+                <li><a href="#">Downloads</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+           
+            <div class="success-box" style="margin-bottom: var(--spacing-xl);">
+                <div class="success-icon">🎉</div>
+                <h1>Purchase Successful!</h1>
+                <p>Your music is ready to download and stream. A receipt has been sent to john@example.com</p>
+                <p style="font-size: 0.9rem;">Order #MS-2024-8472 · Mar 4, 2024</p>
+                <div style="display: flex; gap: var(--spacing-md); justify-content: center; margin-top: var(--spacing-lg); flex-wrap: wrap;">
+                    <a href="player.html" class="btn btn-primary">Listen Now</a>
+                    <a href="#" class="btn btn-secondary">Download</a>
+                </div>
+            </div>
+
+           
+            <div class="order-summary" style="margin-bottom: var(--spacing-xl);">
+                <h2 style="margin-bottom: var(--spacing-lg);">Order Details</h2>
+                <div style="margin-bottom: var(--spacing-md); padding-bottom: var(--spacing-md); border-bottom: 1px solid var(--color-border);">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: var(--spacing-sm); flex-wrap: wrap; gap: var(--spacing-xs);">
+                        <span>🌌 Cosmic Echoes <small style="color: var(--color-text-secondary);">Full Album · Stellar Drift</small></span>
+                        <span>$14.99</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: var(--spacing-sm); flex-wrap: wrap; gap: var(--spacing-xs);">
+                        <span>✨ Stardust Lane <small style="color: var(--color-text-secondary);">Single · Aurora Waves</small></span>
+                        <span>$1.29</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--spacing-xs);">
+                        <span>🔮 Echo Chamber <small style="color: var(--color-text-secondary);">Single · Violet Haze</small></span>
+                        <span>$1.29</span>
+                    </div>
+                </div>
+                <div class="summary-row">
+                    <span>Tax</span>
+                    <span>$1.41</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total Charged</span>
+                    <span>$18.98</span>
+                </div>
+            </div>
+
+            
+            <section class="section">
+                <h2 class="section-title" style="margin-bottom: var(--spacing-lg);">My Library</h2>
+                <div class="library-item">
+                    <div class="library-item-art">🌌</div>
+                    <div style="flex: 1;">
+                        <div style="font-weight: 600;">Cosmic Echoes</div>
+                        <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Stellar Drift · Just Added</div>
+                    </div>
+                    <span class="library-item-owned">✓ Owned</span>
+                </div>
+                <div class="library-item">
+                    <div class="library-item-art">🔥</div>
+                    <div style="flex: 1;">
+                        <div style="font-weight: 600;">Inferno Code</div>
+                        <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Pyroclast · Jan 2024</div>
+                    </div>
+                    <span class="library-item-owned">✓ Owned</span>
+                </div>
+                <div class="library-item">
+                    <div class="library-item-art">🌸</div>
+                    <div style="flex: 1;">
+                        <div style="font-weight: 600;">Neon Petals</div>
+                        <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Violet Haze · Dec 2023</div>
+                    </div>
+                    <span class="library-item-owned">✓ Owned</span>
+                </div>
+                <div class="library-item">
+                    <div class="library-item-art">🌿</div>
+                    <div style="flex: 1;">
+                        <div style="font-weight: 600;">Terra Nova</div>
+                        <div style="color: var(--color-text-secondary); font-size: 0.9rem;">Root Echo · Nov 2023</div>
+                    </div>
+                    <span class="library-item-owned">✓ Owned</span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    
+    <footer class="player-bar">
+        <div class="now-playing">
+            <div class="track-art">🌊</div>
+            <div class="track-info">
+                <span class="track-title">Wave Echo</span>
+                <span class="track-artist">Stellar Drift · Cosmic Echoes</span>
+            </div>
+        </div>
+        <div class="player-controls">
+            <button>🔀</button>
+            <button>⏮</button>
+            <button class="play-btn">▶</button>
+            <button>⏭</button>
+            <button>🔁</button>
+        </div>
+        <div class="progress-bar">
+            <span>2:04</span>
+            <div class="progress-track">
+                <div class="progress-fill" style="width: 40%;"></div>
+            </div>
+            <span>5:31</span>
+        </div>
+    </footer>
+</body>
+</html>

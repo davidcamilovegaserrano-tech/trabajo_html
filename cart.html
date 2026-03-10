@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart — MusicStream</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/base/layout.css">
+    <link rel="stylesheet" href="css/base/components.css">
+</head>
+<body>
+   
+    <header class="main-header">
+        <div class="logo">🎵 Music<span>Stream</span></div>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Discover</a>
+            <a href="success.html" class="nav-link">Library</a>
+            <a href="#" class="nav-link">Store</a>
+        </nav>
+        <div class="header-actions">
+            <div class="cart-icon">
+                🛒
+                <span class="cart-badge">3</span>
+            </div>
+            <div class="profile-avatar">JD</div>
+        </div>
+    </header>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <h3>You Might Also Like</h3>
+            <ul class="playlist-list">
+                <li>⚡ Voltage Dreams <span>$13.99</span></li>
+                <li>🌙 Lunar Drift <span>$9.99</span></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-xl); flex-wrap: wrap; gap: var(--spacing-md);">
+                <h1 style="font-size: 2rem;">Shopping Cart</h1>
+                <a href="index.html" class="btn btn-secondary">← Continue Shopping</a>
+            </div>
+
+           
+            <div style="margin-bottom: var(--spacing-xl);">
+                <div class="cart-item">
+                    <div class="cart-item-art">🌌</div>
+                    <div class="cart-item-info">
+                        <div class="cart-item-title">Cosmic Echoes</div>
+                        <div class="cart-item-meta">Stellar Drift · Full Album · Digital</div>
+                    </div>
+                    <div class="cart-item-qty">
+                        <button class="qty-btn">−</button>
+                        <span>1</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <div class="cart-item-price">$14.99</div>
+                    <button class="cart-item-remove">🗑</button>
+                </div>
+
+                <div class="cart-item">
+                    <div class="cart-item-art">✨</div>
+                    <div class="cart-item-info">
+                        <div class="cart-item-title">Stardust Lane</div>
+                        <div class="cart-item-meta">Aurora Waves · Single Track · MP3 320</div>
+                    </div>
+                    <div class="cart-item-qty">
+                        <button class="qty-btn">−</button>
+                        <span>1</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <div class="cart-item-price">$1.29</div>
+                    <button class="cart-item-remove">🗑</button>
+                </div>
+
+                <div class="cart-item">
+                    <div class="cart-item-art">🔮</div>
+                    <div class="cart-item-info">
+                        <div class="cart-item-title">Echo Chamber</div>
+                        <div class="cart-item-meta">Violet Haze · Single Track · FLAC</div>
+                    </div>
+                    <div class="cart-item-qty">
+                        <button class="qty-btn">−</button>
+                        <span>1</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <div class="cart-item-price">$1.29</div>
+                    <button class="cart-item-remove">🗑</button>
+                </div>
+            </div>
+
+           
+            <div class="order-summary">
+                <h2 style="margin-bottom: var(--spacing-lg);">Order Summary</h2>
+                <div class="summary-row">
+                    <span>Subtotal (3 items)</span>
+                    <span>$17.57</span>
+                </div>
+                <div class="summary-row">
+                    <span>Tax (8%)</span>
+                    <span>$1.41</span>
+                </div>
+                <div class="summary-row">
+                    <span>Download Fee</span>
+                    <span style="color: var(--color-success);">Free</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span>$18.98</span>
+                </div>
+                <a href="checkout.html" class="btn btn-success" style="margin-top: var(--spacing-lg);">
+                    Proceed to Checkout →
+                </a>
+                <div class="security-badge">
+                    <span>🔒</span>
+                    <span>Secure checkout · SSL encrypted</span>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

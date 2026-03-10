@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout — MusicStream</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/base/layout.css">
+    <link rel="stylesheet" href="css/base/components.css">
+    <link rel="stylesheet" href="css/views/checkout.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">🎵 Music<span>Stream</span></div>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Discover</a>
+            <a href="success.html" class="nav-link">Library</a>
+            <a href="#" class="nav-link">Store</a>
+        </nav>
+    </header>
+
+    <div class="app-container">
+        <main class="main-content" style="margin-left: 0; width: 100%;">
+            <div class="checkout-container">
+                <!-- Checkout Form -->
+                <div class="checkout-form">
+                    <div class="checkout-header">
+                        <h1>Secure Checkout</h1>
+                        <p>SSL Secured</p>
+                    </div>
+                    
+                    <div class="checkout-steps">
+                        <div class="step">
+                            <span class="step-number">1</span>
+                            <span>Cart</span>
+                        </div>
+                        <div class="step active">
+                            <span class="step-number">2</span>
+                            <span>Payment</span>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">3</span>
+                            <span>Confirm</span>
+                        </div>
+                    </div>
+
+                   
+                    <div class="form-section">
+                        <h3 class="section-title-checkout">1. Payment Method</h3>
+                        <div class="payment-methods">
+                            <div class="payment-method active">
+                                <div class="payment-method-icon">💳</div>
+                                <div>Credit Card</div>
+                            </div>
+                            <div class="payment-method">
+                                <div class="payment-method-icon">🏦</div>
+                                <div>Debit Card</div>
+                            </div>
+                            <div class="payment-method">
+                                <div class="payment-method-icon">🅿️</div>
+                                <div>PayPal</div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Card Number</label>
+                            <input type="text" class="form-control" placeholder="**** **** **** ****">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Expiry Date</label>
+                                <input type="text" class="form-control" placeholder="MM/YY">
+                            </div>
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="text" class="form-control" placeholder="***">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Name on Card</label>
+                            <input type="text" class="form-control" placeholder="Full name">
+                        </div>
+                    </div>
+
+                    <!-- Billing Address -->
+                    <div class="form-section">
+                        <h3 class="section-title-checkout">2. Billing Address</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" class="form-control">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" class="form-control">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>City</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label>ZIP Code</label>
+                                <input type="text" class="form-control">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>State</label>
+                                <select class="form-control">
+                                    <option>California</option>
+                                    <option>New York</option>
+                                    <option>Texas</option>
+                                    <option>Florida</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Country</label>
+                                <select class="form-control">
+                                    <option>United States</option>
+                                    <option>Canada</option>
+                                    <option>UK</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="success.html" class="btn btn-success">
+                        Place Order — $18.98
+                    </a>
+                    <p style="font-size: 0.85rem; color: var(--color-text-secondary); margin-top: var(--spacing-md); text-align: center;">
+                        By placing your order you agree to our Terms of Service and Privacy Policy
+                    </p>
+
+                    <div class="security-badge">
+                        <span>🔒</span>
+                        <span>Protected by 256-bit SSL encryption</span>
+                    </div>
+                    <div class="payment-methods-icons">
+                        <span>💳</span>
+                        <span>💳</span>
+                        <span>💳</span>
+                        <span>🅿️</span>
+                    </div>
+                </div>
+
+                
+                <div class="order-summary-sidebar">
+                    <h3 style="margin-bottom: var(--spacing-lg);">Order Summary</h3>
+                    <p style="color: var(--color-text-secondary); margin-bottom: var(--spacing-md);">3 items</p>
+                    
+                    <div class="order-items">
+                        <div class="order-item">
+                            <span class="order-item-name">🌌 Cosmic Echoes</span>
+                            <span class="order-item-price">$14.99</span>
+                        </div>
+                        <div class="order-item">
+                            <span class="order-item-name">✨ Stardust Lane</span>
+                            <span class="order-item-price">$1.29</span>
+                        </div>
+                        <div class="order-item">
+                            <span class="order-item-name">🔮 Echo Chamber</span>
+                            <span class="order-item-price">$1.29</span>
+                        </div>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span>$17.57</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax</span>
+                        <span>$1.41</span>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span>$18.98</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
